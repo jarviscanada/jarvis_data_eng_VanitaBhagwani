@@ -1,0 +1,107 @@
+{
+  "education": [
+    {
+      "awards_achievements": [],
+      "degree": "Post-Graduate Diploma",
+      "department": "Global Project Management",
+      "duration": "January 2023 - August 2024",
+      "school_name": "Loyalist College"
+    },
+    {
+      "awards_achievements": [],
+      "degree": "Bachelor of Engineering",
+      "department": "Information Technology",
+      "duration": "June 2016 - June 2019",
+      "school_name": "Thadomal Shahani Engineering College"
+    },
+    {
+      "awards_achievements": [],
+      "degree": "Diploma",
+      "department": "Computer Engineering",
+      "duration": "June 2013 - May 2016",
+      "school_name": "S.H. Mansukhani Institute of Technology"
+    }
+  ],
+  "github_repo_root_url": "https://github.com/jarviscanada/jarvis_data_eng_VanitaBhagwani",
+  "highlighted_projects": [],
+  "jarvis_projects": [
+    {
+      "description": "Developed practical Linux and Bash scripting skills through hands-on exercises in a Linux environment. Practised command-line operations, file and directory management, shell commands, and basic scripting.\n",
+      "git_url": "/linux_sql",
+      "name": "Linux/Bash"
+    },
+    {
+      "description": "Worked with PostgreSQL to practise relational database concepts, database creation, SQL queries, and data manipulation. Used SQL commands to retrieve and manage data and understand relational database operations.\n",
+      "git_url": "/linux_sql/sql",
+      "name": "RDBMS/SQL"
+    },
+    {
+      "description": "Used Git and GitHub for version control, repository management, branching, committing changes, and collaborating through feature branches and pull requests.\n",
+      "git_url": "",
+      "name": "Git \u0026 GitHub"
+    }
+  ],
+  "name": "Vanita Bhagwani",
+  "others": [
+    {
+      "bullets": [
+        "Certified Financial Business Analyst (CFBA) - March 2025",
+        "PMI Agile Certified Practitioner (PMI-ACP) - January 2024",
+        "Lean Six Sigma Foundations - October 2023",
+        "Accenture North America Data Analytics \u0026 Visualization - May 2024",
+        "Google Foundations of Project Management - July 2022"
+      ],
+      "title": "Certifications"
+    }
+  ],
+  "professional_experience": [
+    {
+      "company": "Jarvis",
+      "description": "Developed hands-on technical skills through practical training in Linux, Bash scripting, relational database management, SQL, PostgreSQL, Git, and GitHub. Worked on command-line operations, database creation, SQL queries, data manipulation, version control, repository management, branching, and pull requests. Applied these skills through structured project work in a Linux development environment.\n",
+      "duration": "November 2026 - Present",
+      "title": "Data Engineer Trainee"
+    },
+    {
+      "company": "FDM Group (Deployed to Scotiabank)",
+      "description": "Gathered and documented business requirements for an enterprise identity and access management initiative focused on consolidating customer authentication across banking platforms. Created user stories, acceptance criteria, and requirements traceability matrices. Collaborated with product owners, developers, and stakeholders to clarify requirements, map data flows, support UAT, and maintain project documentation using JIRA and Confluence. Participated in Agile ceremonies and supported integration and data validation activities.\n",
+      "duration": "August 2025 - April 2026",
+      "title": "Business Systems Analyst"
+    },
+    {
+      "company": "Wellness Forever Medicare Pvt. Ltd.",
+      "description": "Analysed business requirements for a digital pharmacy platform supporting medicine ordering, appointment booking, and health record management. Prepared functional documentation, use cases, user stories, test cases, and requirements traceability matrices. Collaborated with business and technical teams, supported UAT, performed SQL data validation, and tested Dynamics 365 CRM functionality. Contributed to defect management, release testing, and improvements to the overall application quality.\n",
+      "duration": "February 2020 - December 2021",
+      "title": "Software QA Analyst \u0026 Business Analyst"
+    }
+  ],
+  "skills": {
+    "competent": [
+      "Linux/Bash",
+      "RDBMS/SQL",
+      "Git",
+      "Business Process Mapping",
+      "Gap Analysis",
+      "Requirements Traceability Matrix (RTM)",
+      "Functional Documentation"
+    ],
+    "familiar": [
+      "SAML/OIDC/OAuth",
+      "Kafka",
+      "REST APIs",
+      "Identity \u0026 Access Management (IAM)",
+      "Power BI"
+    ],
+    "proficient": [
+      "Requirements Elicitation",
+      "Business Requirements Analysis",
+      "User Stories \u0026 Acceptance Criteria",
+      "Stakeholder Management",
+      "SDLC",
+      "Agile/Scrum",
+      "JIRA",
+      "Confluence",
+      "UAT Planning \u0026 Execution"
+    ]
+  },
+  "summary": "Business Analyst and Business Systems Analyst with 2.5 years of experience supporting business and technology initiatives across financial services and digital healthcare. Experienced in requirements elicitation, business and functional documentation, user story writing, acceptance criteria, gap analysis, process mapping, and stakeholder collaboration. Skilled in Agile delivery, User Acceptance Testing (UAT), test planning, defect tracking, and Requirements Traceability Matrix (RTM) maintenance. Hands-on experience with JIRA, Confluence, SQL, and Microsoft Visio. Able to translate business needs into clear requirements and collaborate with cross-functional teams to support successful project delivery"
+}

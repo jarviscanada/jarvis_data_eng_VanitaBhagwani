@@ -1,0 +1,140 @@
+# Preferred name (Characters only)
+name: "Vanita Bhagwani"
+# Your GitHub repo root URL
+github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_VanitaBhagwani
+# Introduce yourself, your academic and professional background.
+# What excites you about the software industry and your passion. At least 80 words
+summary: Business Analyst and Business Systems Analyst with 2.5 years of experience
+  supporting business and technology initiatives across financial services
+  and digital healthcare. Experienced in requirements elicitation, business
+  and functional documentation, user story writing, acceptance criteria,
+  gap analysis, process mapping, and stakeholder collaboration. Skilled in
+  Agile delivery, User Acceptance Testing (UAT), test planning, defect tracking,
+  and Requirements Traceability Matrix (RTM) maintenance. Hands-on experience
+  with JIRA, Confluence, SQL, and Microsoft Visio. Able to translate business
+  needs into clear requirements and collaborate with cross-functional teams
+  to support successful project delivery
+
+
+# Group your skills by level.
+# Your skills can be anything software related (e.g. language, frameworks, methodologies, software, etc.).
+skills:
+  # At least 5 skills:
+  proficient:
+    - Requirements Elicitation
+    - Business Requirements Analysis
+    - User Stories & Acceptance Criteria
+    - Stakeholder Management
+    - SDLC
+    - Agile/Scrum
+    - JIRA
+    - Confluence
+    - UAT Planning & Execution
+
+  competent:
+    - Linux/Bash
+    - RDBMS/SQL
+    - Git
+    - Business Process Mapping
+    - Gap Analysis
+    - Requirements Traceability Matrix (RTM)
+    - Functional Documentation
+
+  familiar:
+    - SAML/OIDC/OAuth
+    - Kafka
+    - REST APIs
+    - Identity & Access Management (IAM)
+    - Power BI
+# List of Jarvis projects
+jarvis_projects:
+  - name: "Linux/Bash"
+    git_url: "/linux_sql"
+    description: >
+      Developed practical Linux and Bash scripting skills through hands-on
+      exercises in a Linux environment. Practised command-line operations,
+      file and directory management, shell commands, and basic scripting.
+
+  - name: "RDBMS/SQL"
+    git_url: "/linux_sql/sql"
+    description: >
+      Worked with PostgreSQL to practise relational database concepts,
+      database creation, SQL queries, and data manipulation. Used SQL
+      commands to retrieve and manage data and understand relational
+      database operations.
+
+  - name: "Git & GitHub"
+    git_url: ""
+    description: >
+      Used Git and GitHub for version control, repository management,
+      branching, committing changes, and collaborating through feature
+      branches and pull requests.
+highlighted_projects: []
+#List of professional experience
+professional_experience:
+  - title: "Data Engineer Trainee"
+    company: "Jarvis"
+    duration: "November 2026 - Present"
+    description: >
+      Developed hands-on technical skills through practical training in Linux,
+      Bash scripting, relational database management, SQL, PostgreSQL, Git, and
+      GitHub. Worked on command-line operations, database creation, SQL queries,
+      data manipulation, version control, repository management, branching,
+      and pull requests. Applied these skills through structured project work
+      in a Linux development environment.
+
+  - title: "Business Systems Analyst"
+    company: "FDM Group (Deployed to Scotiabank)"
+    duration: "August 2025 - April 2026"
+    description: >
+      Gathered and documented business requirements for an enterprise identity
+      and access management initiative focused on consolidating customer
+      authentication across banking platforms. Created user stories,
+      acceptance criteria, and requirements traceability matrices. Collaborated
+      with product owners, developers, and stakeholders to clarify requirements,
+      map data flows, support UAT, and maintain project documentation using
+      JIRA and Confluence. Participated in Agile ceremonies and supported
+      integration and data validation activities.
+
+  - title: "Software QA Analyst & Business Analyst"
+    company: "Wellness Forever Medicare Pvt. Ltd."
+    duration: "February 2020 - December 2021"
+    description: >
+      Analysed business requirements for a digital pharmacy platform supporting
+      medicine ordering, appointment booking, and health record management.
+      Prepared functional documentation, use cases, user stories, test cases,
+      and requirements traceability matrices. Collaborated with business and
+      technical teams, supported UAT, performed SQL data validation, and
+      tested Dynamics 365 CRM functionality. Contributed to defect management,
+      release testing, and improvements to the overall application quality.
+#List of edcuation
+   
+education:
+
+  - school_name: "Loyalist College"
+    duration: "January 2023 - August 2024"
+    degree: "Post-Graduate Diploma"
+    department: "Global Project Management"
+    awards_achievements: []
+
+  - school_name: "Thadomal Shahani Engineering College"
+    duration: "June 2016 - June 2019"
+    degree: "Bachelor of Engineering"
+    department: "Information Technology"
+    awards_achievements: []
+
+  - school_name: "S.H. Mansukhani Institute of Technology"
+    duration: "June 2013 - May 2016"
+    degree: "Diploma"
+    department: "Computer Engineering"
+    awards_achievements: []
+#Optional section
+others:
+    #category
+  - title: "Certifications"
+    bullets:
+      - "Certified Financial Business Analyst (CFBA) - March 2025"
+      - "PMI Agile Certified Practitioner (PMI-ACP) - January 2024"
+      - "Lean Six Sigma Foundations - October 2023"
+      - "Accenture North America Data Analytics & Visualization - May 2024"
+      - "Google Foundations of Project Management - July 2022"
